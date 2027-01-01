@@ -1,7 +1,5 @@
 # Online-Shoppers-Purchasing-Intention-Prediction
 Machine learning project to predict online shoppers' purchasing intention using classification algorithms.
-# Online Shoppers Purchasing Intention Prediction
-
 ## Project Overview
 This project uses machine learning to predict whether an online shopper will make a purchase based on their browsing behaviour during a session.
 
